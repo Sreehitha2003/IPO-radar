@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28 17:29 IST",
+ "updated": "2026-11-29 17:41 IST",
  "ipos": {
   "greenasiaimpex": {
    "id": "greenasiaimpex",
@@ -6520,13 +6520,9 @@
    "gmp": {
     "value": 69,
     "range": null,
-    "asOf": "2026-11-28 17:29 IST · Investorgain"
+    "asOf": "2026-11-29 17:41 IST · Investorgain"
    },
    "gmpHistory": [
-    {
-     "d": "2026-11-09",
-     "v": 69
-    },
     {
      "d": "2026-11-10",
      "v": 69
@@ -6601,6 +6597,10 @@
     },
     {
      "d": "2026-11-28",
+     "v": 69
+    },
+    {
+     "d": "2026-11-29",
      "v": 69
     }
    ],
@@ -6850,13 +6850,9 @@
    "gmp": {
     "value": 15.5,
     "range": null,
-    "asOf": "2026-11-28 17:29 IST · Investorgain"
+    "asOf": "2026-11-29 17:41 IST · Investorgain"
    },
    "gmpHistory": [
-    {
-     "d": "2026-11-09",
-     "v": 15.5
-    },
     {
      "d": "2026-11-10",
      "v": 15.5
@@ -6931,6 +6927,10 @@
     },
     {
      "d": "2026-11-28",
+     "v": 15.5
+    },
+    {
+     "d": "2026-11-29",
      "v": 15.5
     }
    ],
@@ -6968,13 +6968,9 @@
    "gmp": {
     "value": 0,
     "range": null,
-    "asOf": "2026-11-28 17:29 IST · Investorgain"
+    "asOf": "2026-11-29 17:41 IST · Investorgain"
    },
    "gmpHistory": [
-    {
-     "d": "2026-11-09",
-     "v": 0
-    },
     {
      "d": "2026-11-10",
      "v": 0
@@ -7049,6 +7045,10 @@
     },
     {
      "d": "2026-11-28",
+     "v": 0
+    },
+    {
+     "d": "2026-11-29",
      "v": 0
     }
    ],
@@ -7086,13 +7086,9 @@
    "gmp": {
     "value": 8,
     "range": null,
-    "asOf": "2026-11-28 17:29 IST · Investorgain"
+    "asOf": "2026-11-29 17:41 IST · Investorgain"
    },
    "gmpHistory": [
-    {
-     "d": "2026-11-09",
-     "v": 8
-    },
     {
      "d": "2026-11-10",
      "v": 8
@@ -7167,6 +7163,10 @@
     },
     {
      "d": "2026-11-28",
+     "v": 8
+    },
+    {
+     "d": "2026-11-29",
      "v": 8
     }
    ],
@@ -7322,13 +7322,9 @@
    "gmp": {
     "value": 11,
     "range": null,
-    "asOf": "2026-11-28 17:29 IST · Investorgain"
+    "asOf": "2026-11-29 17:41 IST · Investorgain"
    },
    "gmpHistory": [
-    {
-     "d": "2026-11-09",
-     "v": 11
-    },
     {
      "d": "2026-11-10",
      "v": 11
@@ -7403,6 +7399,10 @@
     },
     {
      "d": "2026-11-28",
+     "v": 11
+    },
+    {
+     "d": "2026-11-29",
      "v": 11
     }
    ],
@@ -7677,13 +7677,9 @@
    "gmp": {
     "value": 105,
     "range": null,
-    "asOf": "2026-11-28 17:29 IST · Investorgain"
+    "asOf": "2026-11-29 17:41 IST · Investorgain"
    },
    "gmpHistory": [
-    {
-     "d": "2026-11-09",
-     "v": 105
-    },
     {
      "d": "2026-11-10",
      "v": 105
@@ -7758,6 +7754,10 @@
     },
     {
      "d": "2026-11-28",
+     "v": 105
+    },
+    {
+     "d": "2026-11-29",
      "v": 105
     }
    ],
@@ -7793,13 +7793,9 @@
    "gmp": {
     "value": 0,
     "range": null,
-    "asOf": "2026-11-28 17:29 IST · Investorgain"
+    "asOf": "2026-11-29 17:41 IST · Investorgain"
    },
    "gmpHistory": [
-    {
-     "d": "2026-11-09",
-     "v": 0
-    },
     {
      "d": "2026-11-10",
      "v": 0
@@ -7874,6 +7870,10 @@
     },
     {
      "d": "2026-11-28",
+     "v": 0
+    },
+    {
+     "d": "2026-11-29",
      "v": 0
     }
    ],
@@ -8136,13 +8136,9 @@
    "gmp": {
     "value": 1,
     "range": null,
-    "asOf": "2026-11-28 17:29 IST · Investorgain"
+    "asOf": "2026-11-29 17:41 IST · Investorgain"
    },
    "gmpHistory": [
-    {
-     "d": "2026-11-09",
-     "v": 1
-    },
     {
      "d": "2026-11-10",
      "v": 1
@@ -8217,6 +8213,10 @@
     },
     {
      "d": "2026-11-28",
+     "v": 1
+    },
+    {
+     "d": "2026-11-29",
      "v": 1
     }
    ],
@@ -8474,7 +8474,7 @@
    "gmp": {
     "value": 1,
     "range": null,
-    "asOf": "2026-11-28 17:29 IST · Investorgain"
+    "asOf": "2026-11-29 17:41 IST · Investorgain"
    },
    "gmpHistory": [
     {
@@ -8551,6 +8551,10 @@
     },
     {
      "d": "2026-11-28",
+     "v": 1
+    },
+    {
+     "d": "2026-11-29",
      "v": 1
     }
    ],
@@ -8578,7 +8582,7 @@
    "gmp": {
     "value": 4,
     "range": null,
-    "asOf": "2026-11-28 17:29 IST · Investorgain"
+    "asOf": "2026-11-29 17:41 IST · Investorgain"
    },
    "gmpHistory": [
     {
@@ -8655,6 +8659,10 @@
     },
     {
      "d": "2026-11-28",
+     "v": 4
+    },
+    {
+     "d": "2026-11-29",
      "v": 4
     }
    ],
@@ -8683,13 +8691,9 @@
    "gmp": {
     "value": 27,
     "range": null,
-    "asOf": "2026-11-28 17:29 IST · Investorgain"
+    "asOf": "2026-11-29 17:41 IST · Investorgain"
    },
    "gmpHistory": [
-    {
-     "d": "2026-11-09",
-     "v": 27
-    },
     {
      "d": "2026-11-10",
      "v": 27
@@ -8765,6 +8769,10 @@
     {
      "d": "2026-11-28",
      "v": 27
+    },
+    {
+     "d": "2026-11-29",
+     "v": 27
     }
    ],
    "status": "closed",
@@ -8792,7 +8800,7 @@
    "gmp": {
     "value": 8,
     "range": null,
-    "asOf": "2026-11-28 17:29 IST · Investorgain"
+    "asOf": "2026-11-29 17:41 IST · Investorgain"
    },
    "gmpHistory": [
     {
@@ -8862,6 +8870,10 @@
     {
      "d": "2026-11-28",
      "v": 8
+    },
+    {
+     "d": "2026-11-29",
+     "v": 8
     }
    ],
    "status": "closed",
@@ -8900,7 +8912,7 @@
    "gmp": {
     "value": 17,
     "range": null,
-    "asOf": "2026-11-28 17:29 IST · Investorgain"
+    "asOf": "2026-11-29 17:41 IST · Investorgain"
    },
    "gmpHistory": [
     {
@@ -8970,6 +8982,10 @@
     {
      "d": "2026-11-28",
      "v": 17
+    },
+    {
+     "d": "2026-11-29",
+     "v": 17
     }
    ],
    "gmpPrev": 17,
@@ -8994,7 +9010,7 @@
    "gmp": {
     "value": 0,
     "range": null,
-    "asOf": "2026-11-28 17:29 IST · Investorgain"
+    "asOf": "2026-11-29 17:41 IST · Investorgain"
    },
    "gmpHistory": [
     {
@@ -9048,6 +9064,10 @@
     {
      "d": "2026-11-28",
      "v": 0
+    },
+    {
+     "d": "2026-11-29",
+     "v": 0
     }
    ],
    "status": "closed",
@@ -9074,7 +9094,7 @@
    "gmp": {
     "value": 23,
     "range": null,
-    "asOf": "2026-11-28 17:29 IST · Investorgain"
+    "asOf": "2026-11-29 17:41 IST · Investorgain"
    },
    "gmpHistory": [
     {
@@ -9140,6 +9160,10 @@
     {
      "d": "2026-11-28",
      "v": 23
+    },
+    {
+     "d": "2026-11-29",
+     "v": 23
     }
    ],
    "status": "closed",
@@ -9177,7 +9201,7 @@
    "gmp": {
     "value": 0.7,
     "range": null,
-    "asOf": "2026-11-28 17:29 IST · Investorgain"
+    "asOf": "2026-11-29 17:41 IST · Investorgain"
    },
    "gmpHistory": [
     {
@@ -9239,6 +9263,10 @@
     {
      "d": "2026-11-28",
      "v": 0.7
+    },
+    {
+     "d": "2026-11-29",
+     "v": 0.7
     }
    ],
    "status": "closed",
@@ -9277,7 +9305,7 @@
      1,
      1
     ],
-    "asOf": "2026-11-28 17:29 IST · IPO Watch, Investorgain"
+    "asOf": "2026-11-29 17:41 IST · IPO Watch, Investorgain"
    },
    "gmpHistory": [
     {
@@ -9319,6 +9347,10 @@
     {
      "d": "2026-11-28",
      "v": 1
+    },
+    {
+     "d": "2026-11-29",
+     "v": 1
     }
    ],
    "status": "closed",
@@ -9339,7 +9371,7 @@
     "nii": 1.07,
     "retail": 2.35,
     "total": 1.74,
-    "asOf": "2026-11-28 17:29 IST · IPO Ji",
+    "asOf": "2026-11-29 17:41 IST · IPO Ji",
     "day": "Final"
    }
   },
@@ -9358,7 +9390,7 @@
      3,
      3.5
     ],
-    "asOf": "2026-11-28 17:29 IST · IPO Watch, Investorgain"
+    "asOf": "2026-11-29 17:41 IST · IPO Watch, Investorgain"
    },
    "gmpHistory": [
     {
@@ -9396,6 +9428,10 @@
     {
      "d": "2026-11-28",
      "v": 3
+    },
+    {
+     "d": "2026-11-29",
+     "v": 3
     }
    ],
    "status": "open",
@@ -9407,13 +9443,13 @@
     "No financials on file: verdict uses grey market and demand only"
    ],
    "summary": "Weak on the checklist. Skip unless you have your own strong view.",
-   "gmpPrev": 4,
+   "gmpPrev": 3,
    "subs": {
     "qib": 1,
     "nii": 0.74,
     "retail": 4.09,
     "total": 1.49,
-    "asOf": "2026-11-28 17:29 IST · IPO Ji",
+    "asOf": "2026-11-29 17:41 IST · IPO Ji",
     "day": "Latest"
    }
   },
@@ -9432,7 +9468,7 @@
      0,
      0
     ],
-    "asOf": "2026-11-28 17:29 IST · IPO Watch, Investorgain"
+    "asOf": "2026-11-29 17:41 IST · IPO Watch, Investorgain"
    },
    "gmpHistory": [
     {
@@ -9466,6 +9502,10 @@
     {
      "d": "2026-11-28",
      "v": 0
+    },
+    {
+     "d": "2026-11-29",
+     "v": 0
     }
    ],
    "status": "open",
@@ -9489,12 +9529,12 @@
    "close": "2026-12-04",
    "allot": "2026-12-05",
    "gmp": {
-    "value": 20,
+    "value": 18,
     "range": [
-     20,
+     18,
      20
     ],
-    "asOf": "2026-11-28 17:29 IST · IPO Watch, Investorgain"
+    "asOf": "2026-11-29 17:41 IST · IPO Watch, Investorgain"
    },
    "gmpHistory": [
     {
@@ -9524,18 +9564,22 @@
     {
      "d": "2026-11-28",
      "v": 20
+    },
+    {
+     "d": "2026-11-29",
+     "v": 18
     }
    ],
    "status": "upcoming",
-   "score": 3,
-   "verdict": "listing",
+   "score": 2,
+   "verdict": "wait",
    "reasons": [
-    "Grey market 31% above issue price"
+    "Grey market 28% above issue price"
    ],
    "risks": [
     "No financials on file: verdict uses grey market and demand only"
    ],
-   "summary": "Good for a listing-day trade; sell on listing rather than holding.",
+   "summary": "Mixed signals. Decide on the last day after the institutional (QIB) numbers are in.",
    "gmpPrev": 20
   },
   "ajpackaging": {
@@ -9553,7 +9597,7 @@
      24,
      24
     ],
-    "asOf": "2026-11-28 17:29 IST · IPO Watch, Investorgain"
+    "asOf": "2026-11-29 17:41 IST · IPO Watch, Investorgain"
    },
    "gmpHistory": [
     {
@@ -9582,6 +9626,10 @@
     },
     {
      "d": "2026-11-28",
+     "v": 24
+    },
+    {
+     "d": "2026-11-29",
      "v": 24
     }
    ],
@@ -9612,7 +9660,7 @@
      30,
      30
     ],
-    "asOf": "2026-11-28 17:29 IST · IPO Watch, Investorgain"
+    "asOf": "2026-11-29 17:41 IST · IPO Watch, Investorgain"
    },
    "gmpHistory": [
     {
@@ -9638,6 +9686,10 @@
     {
      "d": "2026-11-28",
      "v": 30
+    },
+    {
+     "d": "2026-11-29",
+     "v": 30
     }
    ],
    "status": "open",
@@ -9650,7 +9702,7 @@
     "No financials on file: verdict uses grey market and demand only"
    ],
    "summary": "Mixed signals. Decide on the last day after the institutional (QIB) numbers are in.",
-   "gmpPrev": 31
+   "gmpPrev": 30
   },
   "airprotechnology": {
    "id": "airprotechnology",
@@ -9667,7 +9719,7 @@
      3,
      3
     ],
-    "asOf": "2026-11-28 17:29 IST · IPO Watch, Investorgain"
+    "asOf": "2026-11-29 17:41 IST · IPO Watch, Investorgain"
    },
    "gmpHistory": [
     {
@@ -9689,6 +9741,10 @@
     {
      "d": "2026-11-28",
      "v": 3
+    },
+    {
+     "d": "2026-11-29",
+     "v": 3
     }
    ],
    "status": "open",
@@ -9707,7 +9763,7 @@
     "nii": 0.59,
     "retail": 1,
     "total": 0.8,
-    "asOf": "2026-11-28 17:29 IST · IPO Ji",
+    "asOf": "2026-11-29 17:41 IST · IPO Ji",
     "day": "Latest"
    }
   },
@@ -9715,8 +9771,8 @@
    "id": "encubeethicals",
    "name": "Encube Ethicals",
    "board": "Mainboard",
-   "priceHigh": null,
-   "priceLow": null,
+   "priceHigh": 658,
+   "priceLow": 629,
    "open": "2026-12-03",
    "close": "2026-12-07",
    "allot": "2026-12-08",
@@ -9725,14 +9781,14 @@
    "verdict": "avoid",
    "reasons": [],
    "risks": [
-    "No grey-market quote yet",
+    "Grey market almost flat (0%)",
     "No financials on file: verdict uses grey market and demand only"
    ],
    "summary": "Weak on the checklist. Skip unless you have your own strong view.",
    "gmp": {
     "value": 0,
     "range": null,
-    "asOf": "2026-11-28 17:29 IST · IPO Watch"
+    "asOf": "2026-11-29 17:41 IST · IPO Watch"
    },
    "gmpHistory": [
     {
@@ -9741,6 +9797,10 @@
     },
     {
      "d": "2026-11-28",
+     "v": 0
+    },
+    {
+     "d": "2026-11-29",
      "v": 0
     }
    ],
@@ -9775,12 +9835,12 @@
    "close": "2026-12-04",
    "allot": "2026-12-05",
    "gmp": {
-    "value": 3,
+    "value": 1.5,
     "range": [
-     3,
+     1.5,
      3
     ],
-    "asOf": "2026-11-28 17:29 IST · IPO Watch, Investorgain"
+    "asOf": "2026-11-29 17:41 IST · IPO Watch, Investorgain"
    },
    "gmpHistory": [
     {
@@ -9794,6 +9854,10 @@
     {
      "d": "2026-11-28",
      "v": 3
+    },
+    {
+     "d": "2026-11-29",
+     "v": 1.5
     }
    ],
    "status": "upcoming",
@@ -9801,7 +9865,7 @@
    "verdict": "avoid",
    "reasons": [],
    "risks": [
-    "Grey market almost flat (3%)",
+    "Grey market almost flat (1%)",
     "No financials on file: verdict uses grey market and demand only"
    ],
    "summary": "Weak on the checklist. Skip unless you have your own strong view.",
@@ -9820,9 +9884,9 @@
     "value": 0,
     "range": [
      0,
-     0
+     5
     ],
-    "asOf": "2026-11-28 17:29 IST · IPO Watch, Investorgain"
+    "asOf": "2026-11-29 17:41 IST · IPO Watch, Investorgain"
    },
    "gmpHistory": [
     {
@@ -9831,6 +9895,10 @@
     },
     {
      "d": "2026-11-28",
+     "v": 0
+    },
+    {
+     "d": "2026-11-29",
      "v": 0
     }
    ],
