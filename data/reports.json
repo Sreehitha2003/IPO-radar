@@ -1,5 +1,30 @@
 [
  {
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30 19:28 IST",
+  "headline": "Nothing strong on the checklist today",
+  "summary": "4 IPOs open and 8 coming up. Wait for final-day numbers: Monomark Engineering (India), Matangi Rubber, Encube Ethicals, Integris Medtech and A J Packaging. Avoid: Foodlink F&B Holdings (India), Airpro Technology India, Milestone Gears, Swara Baby Products, Vishwas Refoils Consumer, Tmc Transformers (India) and Travelstack Tech. Closing today: Foodlink F&B Holdings (India). Your stocks to review: NSDL.",
+  "apply": [],
+  "listing": [],
+  "wait": [
+   "monomarkengineering",
+   "matangirubber",
+   "encubeethicals",
+   "integrismedtech",
+   "ajpackaging"
+  ],
+  "avoid": [
+   "foodlinkfbholdings",
+   "airprotechnology",
+   "milestonegears",
+   "swarababyproducts",
+   "vishwasrefoilsconsumer",
+   "tmctransformers",
+   "travelstacktech"
+  ],
+  "note": "6 of 10 data sources failed today; the rest were used."
+ },
+ {
   "date": "2026-11-29",
   "generatedAt": "2026-11-29 17:41 IST",
   "headline": "Nothing strong on the checklist today",
@@ -1201,32 +1226,6 @@
    "everestimstechnologies",
    "paramountsyntex",
    "vishalnirmiti"
-  ],
-  "avoid": [
-   "nityasgemsjewellery",
-   "dovesoft",
-   "shreetnbpolymers",
-   "sjpultrasonics",
-   "omaraventures",
-   "rkfashion"
-  ],
-  "note": "6 of 10 data sources failed today; the rest were used."
- },
- {
-  "date": "2026-10-01",
-  "generatedAt": "2026-10-01 15:47 IST",
-  "headline": "Vans Electroengineerings is today's strongest call",
-  "summary": "9 IPOs open and 3 coming up. Apply: Vans Electroengineerings. Wait for final-day numbers: Black Opal Consultants, Papadmalji Agro Foods, Paramount Syntex, Vishal Nirmiti and EverestIMS Technologies. Avoid: Nityas Gems Jewellery, Dove Soft, Shree TNB Polymers, SJP Ultrasonics, Omara Ventures and R.K.Fashion. Closing today: Black Opal Consultants, Papadmalji Agro Foods and Vans Electroengineerings. Your stocks to review: NSDL.",
-  "apply": [
-   "vanselectroengineerings"
-  ],
-  "listing": [],
-  "wait": [
-   "blackopalconsultants",
-   "papadmaljiagrofoods",
-   "paramountsyntex",
-   "vishalnirmiti",
-   "everestimstechnologies"
   ],
   "avoid": [
    "nityasgemsjewellery",
