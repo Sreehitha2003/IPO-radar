@@ -1,5 +1,30 @@
 [
  {
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02 03:01 IST",
+  "headline": "No clear buys today; A J Packaging looks good for listing gains",
+  "summary": "3 IPOs open and 8 coming up. Listing gains only: A J Packaging. Wait for final-day numbers: Monomark Engineering (India) and Encube Ethicals. Avoid: Milestone Gears, Swara Baby Products, Vishwas Refoils Consumer, Tmc Transformers (India), Travelstack Tech, Shree Balajee Tapes Packaging, Gujarat Victory Forging and Shreyas Fabtech. Opening today: Monomark Engineering (India) and Swara Baby Products. Your stocks to review: NSDL.",
+  "apply": [],
+  "listing": [
+   "ajpackaging"
+  ],
+  "wait": [
+   "monomarkengineering",
+   "encubeethicals"
+  ],
+  "avoid": [
+   "milestonegears",
+   "swarababyproducts",
+   "vishwasrefoilsconsumer",
+   "tmctransformers",
+   "travelstacktech",
+   "shreebalajeetapespackaging",
+   "gujaratvictoryforging",
+   "shreyasfabtech"
+  ],
+  "note": "6 of 10 data sources failed today; the rest were used."
+ },
+ {
   "date": "2026-11-30",
   "generatedAt": "2026-11-30 19:28 IST",
   "headline": "Nothing strong on the checklist today",
@@ -1212,28 +1237,6 @@
    "jioplatforms",
    "jioplatformmainboard",
    "nityasgemsmainboard"
-  ],
-  "note": "6 of 10 data sources failed today; the rest were used."
- },
- {
-  "date": "2026-10-02",
-  "generatedAt": "2026-10-02 15:24 IST",
-  "headline": "Nothing strong on the checklist today",
-  "summary": "6 IPOs open and 3 coming up. Wait for final-day numbers: EverestIMS Technologies, Paramount Syntex and Vishal Nirmiti. Avoid: Nityas Gems Jewellery, Dove Soft, Shree TNB Polymers, SJP Ultrasonics, Omara Ventures and R.K.Fashion. Your stocks to review: NSDL.",
-  "apply": [],
-  "listing": [],
-  "wait": [
-   "everestimstechnologies",
-   "paramountsyntex",
-   "vishalnirmiti"
-  ],
-  "avoid": [
-   "nityasgemsjewellery",
-   "dovesoft",
-   "shreetnbpolymers",
-   "sjpultrasonics",
-   "omaraventures",
-   "rkfashion"
   ],
   "note": "6 of 10 data sources failed today; the rest were used."
  }

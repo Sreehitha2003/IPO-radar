@@ -1,10 +1,10 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-02",
  "health": [
   {
    "source": "IPO Ji",
    "ok": true,
-   "rows": 12
+   "rows": 15
   },
   {
    "source": "IPO Watch",
@@ -29,7 +29,7 @@
   {
    "source": "IPO Ji (subscription)",
    "ok": true,
-   "rows": 3
+   "rows": 4
   },
   {
    "source": "IPO Premium (subscription)",
