@@ -1,5 +1,34 @@
 [
  {
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03 08:09 IST",
+  "headline": "No clear buys today; A J Packaging and Monomark Engineering (India) look good for listing gains",
+  "summary": "5 IPOs open and 10 coming up. Listing gains only: A J Packaging and Monomark Engineering (India). Wait for final-day numbers: Encube Ethicals, Gujarat Victory Forging and Mehta Hitech Industries. Avoid: Milestone Gears, Swara Baby Products, Vishwas Refoils Consumer, Tmc Transformers (India), Travelstack Tech, Shree Balajee Tapes Packaging, Shreyas Fabtech, Cloud Interiors, Yogiraj Powertech and InCred Holdings. Closing today: A J Packaging. Opening today: Encube Ethicals and Vishwas Refoils Consumer. Your stocks to review: NSDL.",
+  "apply": [],
+  "listing": [
+   "ajpackaging",
+   "monomarkengineering"
+  ],
+  "wait": [
+   "encubeethicals",
+   "gujaratvictoryforging",
+   "mehtahitechindustries"
+  ],
+  "avoid": [
+   "milestonegears",
+   "swarababyproducts",
+   "vishwasrefoilsconsumer",
+   "tmctransformers",
+   "travelstacktech",
+   "shreebalajeetapespackaging",
+   "shreyasfabtech",
+   "cloudinteriors",
+   "yogirajpowertech",
+   "incredholdings"
+  ],
+  "note": "6 of 10 data sources failed today; the rest were used."
+ },
+ {
   "date": "2026-12-02",
   "generatedAt": "2026-12-02 03:01 IST",
   "headline": "No clear buys today; A J Packaging looks good for listing gains",
@@ -1193,31 +1222,6 @@
  {
   "date": "2026-10-04",
   "generatedAt": "2026-10-04 15:26 IST",
-  "headline": "Nothing strong on the checklist today",
-  "summary": "6 IPOs open and 6 coming up. Wait for final-day numbers: EverestIMS Technologies, Paramount Syntex and Vishal Nirmiti. Avoid: Nityas Gems Jewellery, Dove Soft, Shree TNB Polymers, SJP Ultrasonics, Omara Ventures, R.K.Fashion, Jio Platforms, Jio Platform (U) Mainboard and Nityas Gems (O) Mainboard. Your stocks to review: NSDL.",
-  "apply": [],
-  "listing": [],
-  "wait": [
-   "everestimstechnologies",
-   "paramountsyntex",
-   "vishalnirmiti"
-  ],
-  "avoid": [
-   "nityasgemsjewellery",
-   "dovesoft",
-   "shreetnbpolymers",
-   "sjpultrasonics",
-   "omaraventures",
-   "rkfashion",
-   "jioplatforms",
-   "jioplatformmainboard",
-   "nityasgemsmainboard"
-  ],
-  "note": "6 of 10 data sources failed today; the rest were used."
- },
- {
-  "date": "2026-10-03",
-  "generatedAt": "2026-10-03 14:46 IST",
   "headline": "Nothing strong on the checklist today",
   "summary": "6 IPOs open and 6 coming up. Wait for final-day numbers: EverestIMS Technologies, Paramount Syntex and Vishal Nirmiti. Avoid: Nityas Gems Jewellery, Dove Soft, Shree TNB Polymers, SJP Ultrasonics, Omara Ventures, R.K.Fashion, Jio Platforms, Jio Platform (U) Mainboard and Nityas Gems (O) Mainboard. Your stocks to review: NSDL.",
   "apply": [],
