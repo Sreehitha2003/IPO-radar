@@ -1,5 +1,37 @@
 [
  {
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06 17:42 IST",
+  "headline": "No clear buys today; Encube Ethicals looks good for listing gains",
+  "summary": "7 IPOs open and 11 coming up. Listing gains only: Encube Ethicals. Wait for final-day numbers: Gujarat Victory Forging, Yogiraj Powertech and Mehta Hitech Industries. Avoid: Milestone Gears, Vishwas Refoils Consumer, Tmc Transformers (India), Travelstack Tech, Shree Balajee Tapes Packaging, Shreyas Fabtech, Cloud Interiors, Mother Agri Food, Veritas Finance, Aditya Creative Ornaments, Fibe, Lalbaba Engineering, Sobo Films Holdings BSE SME U and Social Worth Technologies. Your stocks to review: NSDL.",
+  "apply": [],
+  "listing": [
+   "encubeethicals"
+  ],
+  "wait": [
+   "gujaratvictoryforging",
+   "yogirajpowertech",
+   "mehtahitechindustries"
+  ],
+  "avoid": [
+   "milestonegears",
+   "vishwasrefoilsconsumer",
+   "tmctransformers",
+   "travelstacktech",
+   "shreebalajeetapespackaging",
+   "shreyasfabtech",
+   "cloudinteriors",
+   "motheragrifood",
+   "veritasfinance",
+   "adityacreativeornaments",
+   "fibe",
+   "lalbabaengineering",
+   "sobofilmsholdingsu",
+   "socialworthtechnologies"
+  ],
+  "note": "6 of 10 data sources failed today; the rest were used."
+ },
+ {
   "date": "2026-12-05",
   "generatedAt": "2026-12-05 17:45 IST",
   "headline": "No clear buys today; Encube Ethicals looks good for listing gains",
@@ -1235,24 +1267,6 @@
   "avoid": [
    "jioplatforms",
    "jioplatformmainboard"
-  ],
-  "note": "6 of 10 data sources failed today; the rest were used."
- },
- {
-  "date": "2026-10-06",
-  "generatedAt": "2026-10-06 16:01 IST",
-  "headline": "Nothing strong on the checklist today",
-  "summary": "1 IPOs open and 4 coming up. Wait for final-day numbers: R.K.Fashion and Paramount Syntex. Avoid: Jio Platforms, Jio Platform (U) Mainboard and HD Fire Protect. Your stocks to review: NSDL.",
-  "apply": [],
-  "listing": [],
-  "wait": [
-   "rkfashion",
-   "paramountsyntex"
-  ],
-  "avoid": [
-   "jioplatforms",
-   "jioplatformmainboard",
-   "hdfireprotect"
   ],
   "note": "6 of 10 data sources failed today; the rest were used."
  }
