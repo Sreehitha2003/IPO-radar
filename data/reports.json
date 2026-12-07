@@ -1,5 +1,40 @@
 [
  {
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07 19:19 IST",
+  "headline": "Encube Ethicals is today's strongest call",
+  "summary": "11 IPOs open and 10 coming up. Apply: Encube Ethicals. Wait for final-day numbers: Vishwas Refoils Consumer, Gujarat Victory Forging, Shreyas Fabtech, Cloud Interiors, Yogiraj Powertech, Mehta Hitech Industries and Lalbaba Engineering. Avoid: Milestone Gears, Tmc Transformers (India), Travelstack Tech, Shree Balajee Tapes Packaging, Mother Agri Food, Veritas Finance, Aditya Creative Ornaments, Fibe, Sobo Films Holdings BSE SME U, Social Worth Technologies, Atomberg Technologies, Oravel Stays (OYO) and OYO. Closing today: Encube Ethicals and Vishwas Refoils Consumer. Opening today: Gujarat Victory Forging, Shreyas Fabtech, Cloud Interiors and Yogiraj Powertech. Your stocks to review: NSDL.",
+  "apply": [
+   "encubeethicals"
+  ],
+  "listing": [],
+  "wait": [
+   "vishwasrefoilsconsumer",
+   "gujaratvictoryforging",
+   "shreyasfabtech",
+   "cloudinteriors",
+   "yogirajpowertech",
+   "mehtahitechindustries",
+   "lalbabaengineering"
+  ],
+  "avoid": [
+   "milestonegears",
+   "tmctransformers",
+   "travelstacktech",
+   "shreebalajeetapespackaging",
+   "motheragrifood",
+   "veritasfinance",
+   "adityacreativeornaments",
+   "fibe",
+   "sobofilmsholdingsu",
+   "socialworthtechnologies",
+   "atombergtechnologies",
+   "oravelstays",
+   "oyo"
+  ],
+  "note": "6 of 10 data sources failed today; the rest were used."
+ },
+ {
   "date": "2026-12-06",
   "generatedAt": "2026-12-06 17:42 IST",
   "headline": "No clear buys today; Encube Ethicals looks good for listing gains",
@@ -1250,23 +1285,6 @@
    "jioplatformmainboard",
    "ravitaengineeringservices",
    "vaibhavvyapaar"
-  ],
-  "note": "6 of 10 data sources failed today; the rest were used."
- },
- {
-  "date": "2026-10-07",
-  "generatedAt": "2026-10-07 15:54 IST",
-  "headline": "Nothing strong on the checklist today",
-  "summary": "1 IPOs open and 3 coming up. Wait for final-day numbers: R.K.Fashion and HD Fire Protect. Avoid: Jio Platforms and Jio Platform (U) Mainboard. Closing today: R.K.Fashion. Your stocks to review: NSDL.",
-  "apply": [],
-  "listing": [],
-  "wait": [
-   "rkfashion",
-   "hdfireprotect"
-  ],
-  "avoid": [
-   "jioplatforms",
-   "jioplatformmainboard"
   ],
   "note": "6 of 10 data sources failed today; the rest were used."
  }
