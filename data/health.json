@@ -1,10 +1,10 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "health": [
   {
    "source": "IPO Ji",
    "ok": true,
-   "rows": 25
+   "rows": 24
   },
   {
    "source": "IPO Watch",
@@ -14,7 +14,7 @@
   {
    "source": "Investorgain",
    "ok": true,
-   "rows": 25
+   "rows": 40
   },
   {
    "source": "IPO Central",
@@ -29,7 +29,7 @@
   {
    "source": "IPO Ji (subscription)",
    "ok": true,
-   "rows": 14
+   "rows": 15
   },
   {
    "source": "IPO Premium (subscription)",

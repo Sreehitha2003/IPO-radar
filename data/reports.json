@@ -1,5 +1,39 @@
 [
  {
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08 20:10 IST",
+  "headline": "Nothing strong on the checklist today",
+  "summary": "11 IPOs open and 10 coming up. Wait for final-day numbers: Yogiraj Powertech, Atomberg Technologies, Shreyas Fabtech, Cloud Interiors, Mehta Hitech Industries and Lalbaba Engineering. Avoid: Tmc Transformers (India), Shree Balajee Tapes Packaging, Gujarat Victory Forging, Mother Agri Food, Veritas Finance, Aditya Creative Ornaments, Fibe, Sobo Films Holdings BSE SME U, Social Worth Technologies, Oravel Stays (OYO), OYO, Govindah Nutrition, Svatantra Microfin, Milestone Gears and Travelstack Tech. Closing today: Milestone Gears, Tmc Transformers (India), Travelstack Tech and Shree Balajee Tapes Packaging. Opening today: Mehta Hitech Industries and Mother Agri Food. Your stocks to review: NSDL.",
+  "apply": [],
+  "listing": [],
+  "wait": [
+   "yogirajpowertech",
+   "atombergtechnologies",
+   "shreyasfabtech",
+   "cloudinteriors",
+   "mehtahitechindustries",
+   "lalbabaengineering"
+  ],
+  "avoid": [
+   "tmctransformers",
+   "shreebalajeetapespackaging",
+   "gujaratvictoryforging",
+   "motheragrifood",
+   "veritasfinance",
+   "adityacreativeornaments",
+   "fibe",
+   "sobofilmsholdingsu",
+   "socialworthtechnologies",
+   "oravelstays",
+   "oyo",
+   "govindahnutrition",
+   "svatantramicrofin",
+   "milestonegears",
+   "travelstacktech"
+  ],
+  "note": "6 of 10 data sources failed today; the rest were used."
+ },
+ {
   "date": "2026-12-07",
   "generatedAt": "2026-12-07 19:19 IST",
   "headline": "Encube Ethicals is today's strongest call",
@@ -1267,24 +1301,6 @@
    "ravitaengineeringservices",
    "vaibhavvyapaar",
    "tnasolutionsemailprotected"
-  ],
-  "note": "6 of 10 data sources failed today; the rest were used."
- },
- {
-  "date": "2026-10-08",
-  "generatedAt": "2026-10-08 16:14 IST",
-  "headline": "Nothing strong on the checklist today",
-  "summary": "0 IPOs open and 5 coming up. Wait for final-day numbers: HD Fire Protect and Jio Platforms. Avoid: Jio Platform (U) Mainboard, Ravita Engineering Services and Vaibhav Vyapaar. Your stocks to review: NSDL.",
-  "apply": [],
-  "listing": [],
-  "wait": [
-   "hdfireprotect",
-   "jioplatforms"
-  ],
-  "avoid": [
-   "jioplatformmainboard",
-   "ravitaengineeringservices",
-   "vaibhavvyapaar"
   ],
   "note": "6 of 10 data sources failed today; the rest were used."
  }
