@@ -1,5 +1,36 @@
 [
  {
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12 01:20 IST",
+  "headline": "No clear buys today; Atomberg Technologies looks good for listing gains",
+  "summary": "6 IPOs open and 11 coming up. Listing gains only: Atomberg Technologies. Wait for final-day numbers: Lalbaba Engineering, Govindah Nutrition, Svatantra Microfin and Sillverton Industries. Avoid: Fibe, Social Worth Technologies, Oravel Stays (OYO), OYO, Alps Digital Devices, Dasra Healthcare, Meta Tech Ventures, Paptech Corp, Appl Containers, Anjali Labtech, NDR InvIT Trust and Hotel Polo Towers. Your stocks to review: NSDL.",
+  "apply": [],
+  "listing": [
+   "atombergtechnologies"
+  ],
+  "wait": [
+   "lalbabaengineering",
+   "govindahnutrition",
+   "svatantramicrofin",
+   "sillvertonindustries"
+  ],
+  "avoid": [
+   "fibe",
+   "socialworthtechnologies",
+   "oravelstays",
+   "oyo",
+   "alpsdigitaldevices",
+   "dasrahealthcare",
+   "metatechventures",
+   "paptechcorp",
+   "applcontainers",
+   "anjalilabtech",
+   "ndrinvittrust",
+   "hotelpolotowers"
+  ],
+  "note": "6 of 10 data sources failed today; the rest were used."
+ },
+ {
   "date": "2026-12-11",
   "generatedAt": "2026-12-11 00:03 IST",
   "headline": "No clear buys today; Atomberg Technologies looks good for listing gains",
@@ -1295,28 +1326,5 @@
    "shellz"
   ],
   "note": "7 of 10 data sources failed today; the rest were used."
- },
- {
-  "date": "2026-10-11",
-  "generatedAt": "2026-10-11 15:38 IST",
-  "headline": "Nothing strong on the checklist today",
-  "summary": "0 IPOs open and 10 coming up. Wait for final-day numbers: Jio Platforms, HD Fire Protect, Ravita Engineering Services and Fusion CX. Avoid: Jio Platform (U) Mainboard, Vaibhav Vyapaar, Bonfiglioli Transmissions, Sahajanand Medical Technologies, Zetwerk Manufacturing Upcoming and Tonbo Imaging India. Opening today: SJP Ultrasonic BSE SME CT and SJP Ultrasonic BSE SME C Allotted. Your stocks to review: NSDL.",
-  "apply": [],
-  "listing": [],
-  "wait": [
-   "jioplatforms",
-   "hdfireprotect",
-   "ravitaengineeringservices",
-   "fusioncx"
-  ],
-  "avoid": [
-   "jioplatformmainboard",
-   "vaibhavvyapaar",
-   "bonfigliolitransmissions",
-   "sahajanandmedicaltechnologies",
-   "zetwerkmanufacturing",
-   "tonboimaging"
-  ],
-  "note": "6 of 10 data sources failed today; the rest were used."
  }
 ]
