@@ -1,5 +1,38 @@
 [
  {
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13 00:02 IST",
+  "headline": "No clear buys today; Atomberg Technologies looks good for listing gains",
+  "summary": "6 IPOs open and 13 coming up. Listing gains only: Atomberg Technologies. Wait for final-day numbers: Lalbaba Engineering, Govindah Nutrition and Sillverton Industries. Avoid: Fibe, Social Worth Technologies, Oravel Stays (OYO), OYO, Svatantra Microfin, Alps Digital Devices, Dasra Healthcare, Meta Tech Ventures, Paptech Corp, Appl Containers, Anjali Labtech, NDR InvIT Trust, Hotel Polo Towers, Carlsberg India and Ujin Pharma. Your stocks to review: NSDL.",
+  "apply": [],
+  "listing": [
+   "atombergtechnologies"
+  ],
+  "wait": [
+   "lalbabaengineering",
+   "govindahnutrition",
+   "sillvertonindustries"
+  ],
+  "avoid": [
+   "fibe",
+   "socialworthtechnologies",
+   "oravelstays",
+   "oyo",
+   "svatantramicrofin",
+   "alpsdigitaldevices",
+   "dasrahealthcare",
+   "metatechventures",
+   "paptechcorp",
+   "applcontainers",
+   "anjalilabtech",
+   "ndrinvittrust",
+   "hotelpolotowers",
+   "carlsberg",
+   "ujinpharma"
+  ],
+  "note": "6 of 10 data sources failed today; the rest were used."
+ },
+ {
   "date": "2026-12-12",
   "generatedAt": "2026-12-12 01:20 IST",
   "headline": "No clear buys today; Atomberg Technologies looks good for listing gains",
@@ -1301,30 +1334,5 @@
    "shellz"
   ],
   "note": "6 of 10 data sources failed today; the rest were used."
- },
- {
-  "date": "2026-10-12",
-  "generatedAt": "2026-10-12 16:34 IST",
-  "headline": "No clear buys today; Tonbo Imaging India looks good for listing gains",
-  "summary": "0 IPOs open and 11 coming up. Listing gains only: Tonbo Imaging India. Wait for final-day numbers: Jio Platforms, HD Fire Protect, Bonfiglioli Transmissions, Ravita Engineering Services, Sahajanand Medical Technologies and Zetwerk Manufacturing Upcoming. Avoid: Jio Platform (U) Mainboard, Vaibhav Vyapaar, Fusion CX and Shellz India. Your stocks to review: NSDL.",
-  "apply": [],
-  "listing": [
-   "tonboimaging"
-  ],
-  "wait": [
-   "jioplatforms",
-   "hdfireprotect",
-   "bonfigliolitransmissions",
-   "ravitaengineeringservices",
-   "sahajanandmedicaltechnologies",
-   "zetwerkmanufacturing"
-  ],
-  "avoid": [
-   "jioplatformmainboard",
-   "vaibhavvyapaar",
-   "fusioncx",
-   "shellz"
-  ],
-  "note": "7 of 10 data sources failed today; the rest were used."
  }
 ]
