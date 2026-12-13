@@ -1,9 +1,9 @@
 [
  {
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13 00:02 IST",
+  "generatedAt": "2026-12-13 23:30 IST",
   "headline": "No clear buys today; Atomberg Technologies looks good for listing gains",
-  "summary": "6 IPOs open and 13 coming up. Listing gains only: Atomberg Technologies. Wait for final-day numbers: Lalbaba Engineering, Govindah Nutrition and Sillverton Industries. Avoid: Fibe, Social Worth Technologies, Oravel Stays (OYO), OYO, Svatantra Microfin, Alps Digital Devices, Dasra Healthcare, Meta Tech Ventures, Paptech Corp, Appl Containers, Anjali Labtech, NDR InvIT Trust, Hotel Polo Towers, Carlsberg India and Ujin Pharma. Your stocks to review: NSDL.",
+  "summary": "6 IPOs open and 13 coming up. Listing gains only: Atomberg Technologies. Wait for final-day numbers: Lalbaba Engineering, Govindah Nutrition, Svatantra Microfin and Sillverton Industries. Avoid: Fibe, Social Worth Technologies, Oravel Stays (OYO), OYO, Alps Digital Devices, Dasra Healthcare, Meta Tech Ventures, Paptech Corp, Appl Containers, Anjali Labtech, NDR InvIT Trust, Hotel Polo Towers, Carlsberg India and Ujin Pharma. Your stocks to review: NSDL.",
   "apply": [],
   "listing": [
    "atombergtechnologies"
@@ -11,6 +11,7 @@
   "wait": [
    "lalbabaengineering",
    "govindahnutrition",
+   "svatantramicrofin",
    "sillvertonindustries"
   ],
   "avoid": [
@@ -18,7 +19,6 @@
    "socialworthtechnologies",
    "oravelstays",
    "oyo",
-   "svatantramicrofin",
    "alpsdigitaldevices",
    "dasrahealthcare",
    "metatechventures",
