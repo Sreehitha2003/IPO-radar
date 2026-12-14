@@ -1,5 +1,37 @@
 [
  {
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15 01:09 IST",
+  "headline": "Atomberg Technologies is today's strongest call",
+  "summary": "7 IPOs open and 11 coming up. Apply: Atomberg Technologies. Wait for final-day numbers: Govindah Nutrition, Carlsberg India, Svatantra Microfin and Sillverton Industries. Avoid: OYO, Alps Digital Devices, Dasra Healthcare, Meta Tech Ventures, Paptech Corp, Appl Containers, Anjali Labtech, NDR InvIT Trust, Hotel Polo Towers, Ujin Pharma, Harit Industries, Apar Advertisers and Oravel Stays (OYO). Closing today: Atomberg Technologies, Oravel Stays (OYO) and Govindah Nutrition. Opening today: Alps Digital Devices, Dasra Healthcare, Meta Tech Ventures and Paptech Corp. Your stocks to review: NSDL.",
+  "apply": [
+   "atombergtechnologies"
+  ],
+  "listing": [],
+  "wait": [
+   "govindahnutrition",
+   "carlsberg",
+   "svatantramicrofin",
+   "sillvertonindustries"
+  ],
+  "avoid": [
+   "oyo",
+   "alpsdigitaldevices",
+   "dasrahealthcare",
+   "metatechventures",
+   "paptechcorp",
+   "applcontainers",
+   "anjalilabtech",
+   "ndrinvittrust",
+   "hotelpolotowers",
+   "ujinpharma",
+   "haritindustries",
+   "aparadvertisers",
+   "oravelstays"
+  ],
+  "note": "6 of 10 data sources failed today; the rest were used."
+ },
+ {
   "date": "2026-12-13",
   "generatedAt": "2026-12-13 23:30 IST",
   "headline": "No clear buys today; Atomberg Technologies looks good for listing gains",
@@ -1309,30 +1341,5 @@
    "shellz"
   ],
   "note": "7 of 10 data sources failed today; the rest were used."
- },
- {
-  "date": "2026-10-13",
-  "generatedAt": "2026-10-13 16:16 IST",
-  "headline": "No clear buys today; HD Fire Protect and Tonbo Imaging India look good for listing gains",
-  "summary": "3 IPOs open and 8 coming up. Listing gains only: HD Fire Protect and Tonbo Imaging India. Wait for final-day numbers: Jio Platforms, Bonfiglioli Transmissions, Fusion CX, Sahajanand Medical Technologies and Zetwerk Manufacturing Upcoming. Avoid: Jio Platform (U) Mainboard, Ravita Engineering Services, Vaibhav Vyapaar and Shellz India. Opening today: Sai Urja Indo BSE SME C Allotted, HD Fire Protect, Ravita Engineering Services and Vaibhav Vyapaar. Your stocks to review: NSDL.",
-  "apply": [],
-  "listing": [
-   "hdfireprotect",
-   "tonboimaging"
-  ],
-  "wait": [
-   "jioplatforms",
-   "bonfigliolitransmissions",
-   "fusioncx",
-   "sahajanandmedicaltechnologies",
-   "zetwerkmanufacturing"
-  ],
-  "avoid": [
-   "jioplatformmainboard",
-   "ravitaengineeringservices",
-   "vaibhavvyapaar",
-   "shellz"
-  ],
-  "note": "6 of 10 data sources failed today; the rest were used."
  }
 ]
