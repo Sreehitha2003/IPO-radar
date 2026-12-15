@@ -1,5 +1,34 @@
 [
  {
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16 04:56 IST",
+  "headline": "No clear buys today; Anjali Labtech looks good for listing gains",
+  "summary": "6 IPOs open and 9 coming up. Listing gains only: Anjali Labtech. Wait for final-day numbers: Dasra Healthcare, Carlsberg India, Alps Digital Devices and Sillverton Industries. Avoid: Svatantra Microfin, Meta Tech Ventures, Paptech Corp, Appl Containers, NDR InvIT Trust, Hotel Polo Towers, Ujin Pharma, Harit Industries, Apar Advertisers and Transline Technologies. Closing today: Svatantra Microfin. Opening today: Sobo Films Holdings BSE SME U, Svatantra Microfin and Sillverton Industries. Your stocks to review: NSDL.",
+  "apply": [],
+  "listing": [
+   "anjalilabtech"
+  ],
+  "wait": [
+   "dasrahealthcare",
+   "carlsberg",
+   "alpsdigitaldevices",
+   "sillvertonindustries"
+  ],
+  "avoid": [
+   "svatantramicrofin",
+   "metatechventures",
+   "paptechcorp",
+   "applcontainers",
+   "ndrinvittrust",
+   "hotelpolotowers",
+   "ujinpharma",
+   "haritindustries",
+   "aparadvertisers",
+   "translinetechnologies"
+  ],
+  "note": "6 of 10 data sources failed today; the rest were used."
+ },
+ {
   "date": "2026-12-15",
   "generatedAt": "2026-12-15 01:09 IST",
   "headline": "Atomberg Technologies is today's strongest call",
@@ -1313,31 +1342,6 @@
    "jioplatformmainboard",
    "ravitaengineeringservices",
    "vaibhavvyapaar",
-   "shellz"
-  ],
-  "note": "7 of 10 data sources failed today; the rest were used."
- },
- {
-  "date": "2026-10-14",
-  "generatedAt": "2026-10-14 14:21 IST",
-  "headline": "No clear buys today; HD Fire Protect and Tonbo Imaging India look good for listing gains",
-  "summary": "3 IPOs open and 8 coming up. Listing gains only: HD Fire Protect and Tonbo Imaging India. Wait for final-day numbers: Jio Platforms, Bonfiglioli Transmissions, Sahajanand Medical Technologies and Zetwerk Manufacturing Upcoming. Avoid: Jio Platform (U) Mainboard, Ravita Engineering Services, Vaibhav Vyapaar, Fusion CX and Shellz India. Your stocks to review: NSDL.",
-  "apply": [],
-  "listing": [
-   "hdfireprotect",
-   "tonboimaging"
-  ],
-  "wait": [
-   "jioplatforms",
-   "bonfigliolitransmissions",
-   "sahajanandmedicaltechnologies",
-   "zetwerkmanufacturing"
-  ],
-  "avoid": [
-   "jioplatformmainboard",
-   "ravitaengineeringservices",
-   "vaibhavvyapaar",
-   "fusioncx",
    "shellz"
   ],
   "note": "7 of 10 data sources failed today; the rest were used."
