@@ -1,9 +1,9 @@
 [
  {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16 04:56 IST",
+  "generatedAt": "2026-12-16 20:05 IST",
   "headline": "No clear buys today; Anjali Labtech looks good for listing gains",
-  "summary": "6 IPOs open and 9 coming up. Listing gains only: Anjali Labtech. Wait for final-day numbers: Dasra Healthcare, Carlsberg India, Alps Digital Devices and Sillverton Industries. Avoid: Svatantra Microfin, Meta Tech Ventures, Paptech Corp, Appl Containers, NDR InvIT Trust, Hotel Polo Towers, Ujin Pharma, Harit Industries, Apar Advertisers and Transline Technologies. Closing today: Svatantra Microfin. Opening today: Sobo Films Holdings BSE SME U, Svatantra Microfin and Sillverton Industries. Your stocks to review: NSDL.",
+  "summary": "6 IPOs open and 14 coming up. Listing gains only: Anjali Labtech. Wait for final-day numbers: Dasra Healthcare, Carlsberg India, Alps Digital Devices, Meta Tech Ventures and Sillverton Industries. Avoid: Paptech Corp, Appl Containers, NDR InvIT Trust, Hotel Polo Towers, Ujin Pharma, Harit Industries, Apar Advertisers, Transline Technologies, Neptune Holidays, Krishna Buildspace, Sagar Defence Engineering, Supreet Chemicals, Ecofuel Systems and Svatantra Microfin. Closing today: Svatantra Microfin. Opening today: Sobo Films Holdings BSE SME U, Svatantra Microfin and Sillverton Industries. Your stocks to review: NSDL.",
   "apply": [],
   "listing": [
    "anjalilabtech"
@@ -12,11 +12,10 @@
    "dasrahealthcare",
    "carlsberg",
    "alpsdigitaldevices",
+   "metatechventures",
    "sillvertonindustries"
   ],
   "avoid": [
-   "svatantramicrofin",
-   "metatechventures",
    "paptechcorp",
    "applcontainers",
    "ndrinvittrust",
@@ -24,7 +23,13 @@
    "ujinpharma",
    "haritindustries",
    "aparadvertisers",
-   "translinetechnologies"
+   "translinetechnologies",
+   "neptuneholidays",
+   "krishnabuildspace",
+   "sagardefenceengineering",
+   "supreetchemicals",
+   "ecofuelsystems",
+   "svatantramicrofin"
   ],
   "note": "6 of 10 data sources failed today; the rest were used."
  },
