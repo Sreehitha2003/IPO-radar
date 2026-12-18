@@ -1,5 +1,34 @@
 [
  {
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18 15:20 IST",
+  "headline": "No clear buys today; Sillverton Industries and Anjali Labtech look good for listing gains",
+  "summary": "9 IPOs open and 6 coming up. Listing gains only: Sillverton Industries and Anjali Labtech. Wait for final-day numbers: Appl Containers, Carlsberg India, Harit Industries and Ujin Pharma. Avoid: NDR InvIT Trust, Hotel Polo Towers, Apar Advertisers, Transline Technologies, Neptune Holidays, Krishna Buildspace, Sagar Defence Engineering, Supreet Chemicals and Ecofuel Systems. Closing today: Sillverton Industries. Opening today: OYO, Anjali Labtech, NDR InvIT Trust and Apar Advertisers. Your stocks to review: NSDL.",
+  "apply": [],
+  "listing": [
+   "sillvertonindustries",
+   "anjalilabtech"
+  ],
+  "wait": [
+   "applcontainers",
+   "carlsberg",
+   "haritindustries",
+   "ujinpharma"
+  ],
+  "avoid": [
+   "ndrinvittrust",
+   "hotelpolotowers",
+   "aparadvertisers",
+   "translinetechnologies",
+   "neptuneholidays",
+   "krishnabuildspace",
+   "sagardefenceengineering",
+   "supreetchemicals",
+   "ecofuelsystems"
+  ],
+  "note": "9 of 10 data sources failed today; the rest were used."
+ },
+ {
   "date": "2026-12-17",
   "generatedAt": "2026-12-17 15:35 IST",
   "headline": "No clear buys today; Anjali Labtech looks good for listing gains",
@@ -1332,28 +1361,6 @@
   "avoid": [
    "jioplatformmainboard",
    "zetwerkmanufacturing",
-   "shellz"
-  ],
-  "note": "7 of 10 data sources failed today; the rest were used."
- },
- {
-  "date": "2026-10-16",
-  "generatedAt": "2026-10-16 13:48 IST",
-  "headline": "Tonbo Imaging India is today's strongest call",
-  "summary": "5 IPOs open and 3 coming up. Apply: Tonbo Imaging India. Wait for final-day numbers: Jio Platforms, Bonfiglioli Transmissions, Sahajanand Medical Technologies, Zetwerk Manufacturing Upcoming and Paras Healthcare. Avoid: Jio Platform (U) Mainboard and Shellz India. Your stocks to review: NSDL.",
-  "apply": [
-   "tonboimaging"
-  ],
-  "listing": [],
-  "wait": [
-   "jioplatforms",
-   "bonfigliolitransmissions",
-   "sahajanandmedicaltechnologies",
-   "zetwerkmanufacturing",
-   "parashealthcare"
-  ],
-  "avoid": [
-   "jioplatformmainboard",
    "shellz"
   ],
   "note": "7 of 10 data sources failed today; the rest were used."
