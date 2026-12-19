@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 15:20 IST",
+ "updated": "2026-12-19 14:55 IST",
  "ipos": {
   "greenasiaimpex": {
    "id": "greenasiaimpex",
@@ -12129,7 +12129,7 @@
    "score": 1,
    "verdict": "wait",
    "reasons": [
-    "Institutions (QIB) bid 3.92x"
+    "Institutions (QIB) bid 5.36x"
    ],
    "risks": [
     "Grey market almost flat (1%)",
@@ -12138,11 +12138,11 @@
    "summary": "Bidding closed. If you were allotted, don't expect much of a listing gain.",
    "gmpPrev": 2,
    "subs": {
-    "qib": 3.92,
-    "nii": 1.25,
-    "retail": 0.64,
-    "total": 1.71,
-    "asOf": "2026-12-18 15:20 IST · IPO Ji",
+    "qib": 5.36,
+    "nii": 1.68,
+    "retail": 1.13,
+    "total": 2.45,
+    "asOf": "2026-12-19 14:55 IST · IPO Ji",
     "day": "Final"
    }
   },
@@ -12204,7 +12204,7 @@
     "nii": 34.32,
     "retail": 15.15,
     "total": 22,
-    "asOf": "2026-12-18 15:20 IST · IPO Ji",
+    "asOf": "2026-12-19 14:55 IST · IPO Ji",
     "day": "Final"
    }
   },
@@ -12265,7 +12265,7 @@
     "nii": 2.13,
     "retail": 2.1,
     "total": 2.12,
-    "asOf": "2026-12-18 15:20 IST · IPO Ji",
+    "asOf": "2026-12-19 14:55 IST · IPO Ji",
     "day": "Final"
    }
   },
@@ -12326,7 +12326,7 @@
     "nii": 58.7,
     "retail": 70.44,
     "total": 64.57,
-    "asOf": "2026-12-18 15:20 IST · IPO Ji",
+    "asOf": "2026-12-19 14:55 IST · IPO Ji",
     "day": "Final"
    }
   },
@@ -12381,7 +12381,7 @@
     "nii": 2.09,
     "retail": 0.33,
     "total": 1.19,
-    "asOf": "2026-12-18 15:20 IST · IPO Ji",
+    "asOf": "2026-12-19 14:55 IST · IPO Ji",
     "day": "Final"
    }
   },
@@ -12420,26 +12420,26 @@
      "v": 6
     }
    ],
-   "status": "open",
+   "status": "closed",
    "score": 3,
    "verdict": "listing",
    "reasons": [
     "Modest grey market premium (8%)",
-    "Institutions (QIB) bid 2.35x",
-    "Subscribed 6.38x overall"
+    "Institutions (QIB) bid 3.23x",
+    "Subscribed 7.66x overall"
    ],
    "risks": [
     "No financials on file: verdict uses grey market and demand only"
    ],
-   "summary": "Good for a listing-day trade; sell on listing rather than holding.",
+   "summary": "Bidding closed. If you were allotted, a listing gain looks likely.",
    "gmpPrev": 7,
    "subs": {
-    "qib": 2.35,
-    "nii": 14.57,
-    "retail": 5.16,
-    "total": 6.38,
-    "asOf": "2026-12-18 15:20 IST · IPO Ji",
-    "day": "Latest"
+    "qib": 3.23,
+    "nii": 16.75,
+    "retail": 6.3,
+    "total": 7.66,
+    "asOf": "2026-12-19 14:55 IST · IPO Ji",
+    "day": "Final"
    }
   },
   "applcontainers": {
@@ -12488,10 +12488,10 @@
    "gmpPrev": 24,
    "subs": {
     "qib": 10.71,
-    "nii": 0.56,
-    "retail": 0.93,
-    "total": 3.65,
-    "asOf": "2026-12-18 15:20 IST · IPO Ji",
+    "nii": 0.71,
+    "retail": 1.04,
+    "total": 3.73,
+    "asOf": "2026-12-19 14:55 IST · IPO Ji",
     "day": "Latest"
    }
   },
@@ -12543,10 +12543,10 @@
    "gmpPrev": 250,
    "subs": {
     "qib": 0.01,
-    "nii": 5.4,
-    "retail": 2.64,
-    "total": 2.48,
-    "asOf": "2026-12-18 15:20 IST · IPO Ji",
+    "nii": 7.12,
+    "retail": 3.12,
+    "total": 3.09,
+    "asOf": "2026-12-19 14:55 IST · IPO Ji",
     "day": "Latest"
    }
   },
@@ -12597,10 +12597,10 @@
    "gmpPrev": 0,
    "subs": {
     "qib": 0,
-    "nii": 0.09,
+    "nii": 0.1,
     "retail": 0,
-    "total": 0.04,
-    "asOf": "2026-12-18 15:20 IST · IPO Ji",
+    "total": 0.05,
+    "asOf": "2026-12-19 14:55 IST · IPO Ji",
     "day": "Latest"
    }
   },
@@ -12649,9 +12649,9 @@
    "subs": {
     "qib": 0,
     "nii": 0.25,
-    "retail": 0.07,
+    "retail": 0.08,
     "total": 0.09,
-    "asOf": "2026-12-18 15:20 IST · IPO Ji",
+    "asOf": "2026-12-19 14:55 IST · IPO Ji",
     "day": "Latest"
    }
   },
@@ -12696,10 +12696,10 @@
    "gmpPrev": 100,
    "subs": {
     "qib": 0.28,
-    "nii": 4.41,
-    "retail": 1.94,
-    "total": 2,
-    "asOf": "2026-12-18 15:20 IST · IPO Ji",
+    "nii": 5.45,
+    "retail": 2.16,
+    "total": 2.33,
+    "asOf": "2026-12-19 14:55 IST · IPO Ji",
     "day": "Latest"
    }
   },
@@ -12745,10 +12745,10 @@
    "gmpPrev": 5,
    "subs": {
     "qib": 2.76,
-    "nii": 1.66,
-    "retail": 0.41,
-    "total": 1.35,
-    "asOf": "2026-12-18 15:20 IST · IPO Ji",
+    "nii": 1.86,
+    "retail": 0.46,
+    "total": 1.42,
+    "asOf": "2026-12-19 14:55 IST · IPO Ji",
     "day": "Latest"
    }
   },
@@ -12783,7 +12783,7 @@
    "score": 2,
    "verdict": "wait",
    "reasons": [
-    "Institutions (QIB) bid 13.93x"
+    "Institutions (QIB) bid 19x"
    ],
    "risks": [
     "SME issue: small company, big lots, low liquidity",
@@ -12793,11 +12793,11 @@
    "summary": "Mixed signals. Decide on the last day after the institutional (QIB) numbers are in.",
    "gmpPrev": 0,
    "subs": {
-    "qib": 13.93,
-    "nii": 5.21,
+    "qib": 19,
+    "nii": 5.51,
     "retail": 0.15,
-    "total": 1.55,
-    "asOf": "2026-12-18 15:20 IST · IPO Ji",
+    "total": 1.68,
+    "asOf": "2026-12-19 14:55 IST · IPO Ji",
     "day": "Latest"
    }
   },
@@ -12841,10 +12841,10 @@
    "gmpPrev": 0,
    "subs": {
     "qib": 1.68,
-    "nii": 0.89,
-    "retail": 1.16,
-    "total": 1.25,
-    "asOf": "2026-12-18 15:20 IST · IPO Ji",
+    "nii": 1.67,
+    "retail": 1.67,
+    "total": 1.67,
+    "asOf": "2026-12-19 14:55 IST · IPO Ji",
     "day": "Latest"
    }
   },
