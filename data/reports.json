@@ -1,5 +1,34 @@
 [
  {
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21 16:23 IST",
+  "headline": "Carlsberg India is today's strongest call",
+  "summary": "11 IPOs open and 3 coming up. Apply: Carlsberg India. Listing gains only: Anjali Labtech, Appl Containers and Ujin Pharma. Wait for final-day numbers: Harit Industries, Hotel Polo Towers and Ecofuel Systems. Avoid: NDR InvIT Trust, Apar Advertisers, Transline Technologies, Neptune Holidays, Krishna Buildspace, Sagar Defence Engineering and Supreet Chemicals. Closing today: Appl Containers, Hotel Polo Towers, Carlsberg India, Ujin Pharma and Harit Industries. Opening today: Transline Technologies, Neptune Holidays and Ecofuel Systems. Your stocks to review: NSDL.",
+  "apply": [
+   "carlsberg"
+  ],
+  "listing": [
+   "anjalilabtech",
+   "applcontainers",
+   "ujinpharma"
+  ],
+  "wait": [
+   "haritindustries",
+   "hotelpolotowers",
+   "ecofuelsystems"
+  ],
+  "avoid": [
+   "ndrinvittrust",
+   "aparadvertisers",
+   "translinetechnologies",
+   "neptuneholidays",
+   "krishnabuildspace",
+   "sagardefenceengineering",
+   "supreetchemicals"
+  ],
+  "note": "9 of 10 data sources failed today; the rest were used."
+ },
+ {
   "date": "2026-12-20",
   "generatedAt": "2026-12-20 15:03 IST",
   "headline": "No clear buys today; Anjali Labtech looks good for listing gains",
@@ -1350,30 +1379,6 @@
    "core4engineersu",
    "eaaaalternatives",
    "sfcenvironmentaltechnologies"
-  ],
-  "note": "7 of 10 data sources failed today; the rest were used."
- },
- {
-  "date": "2026-10-19",
-  "generatedAt": "2026-10-19 14:34 IST",
-  "headline": "Tonbo Imaging India and Bonfiglioli Transmissions are today's strongest calls",
-  "summary": "6 IPOs open and 4 coming up. Apply: Tonbo Imaging India and Bonfiglioli Transmissions. Wait for final-day numbers: Shellz India, Jio Platforms, Sahajanand Medical Technologies, Paras Healthcare and BLS Polymers. Avoid: Jio Platform (U) Mainboard, Zetwerk Manufacturing Upcoming and Core4 Engineers BSE SME U. Closing today: Bonfiglioli Transmissions, Sahajanand Medical Technologies, Zetwerk Manufacturing Upcoming, Tonbo Imaging India and Shellz India. Your stocks to review: NSDL.",
-  "apply": [
-   "tonboimaging",
-   "bonfigliolitransmissions"
-  ],
-  "listing": [],
-  "wait": [
-   "shellz",
-   "jioplatforms",
-   "sahajanandmedicaltechnologies",
-   "parashealthcare",
-   "blspolymers"
-  ],
-  "avoid": [
-   "jioplatformmainboard",
-   "zetwerkmanufacturing",
-   "core4engineersu"
   ],
   "note": "7 of 10 data sources failed today; the rest were used."
  }

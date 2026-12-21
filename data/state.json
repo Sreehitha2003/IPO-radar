@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 15:03 IST",
+ "updated": "2026-12-21 16:23 IST",
  "ipos": {
   "greenasiaimpex": {
    "id": "greenasiaimpex",
@@ -12142,7 +12142,7 @@
     "nii": 1.68,
     "retail": 1.13,
     "total": 2.45,
-    "asOf": "2026-12-20 15:03 IST · IPO Ji",
+    "asOf": "2026-12-21 16:23 IST · IPO Ji",
     "day": "Final"
    }
   },
@@ -12204,7 +12204,7 @@
     "nii": 34.32,
     "retail": 15.15,
     "total": 22,
-    "asOf": "2026-12-20 15:03 IST · IPO Ji",
+    "asOf": "2026-12-21 16:23 IST · IPO Ji",
     "day": "Final"
    }
   },
@@ -12265,7 +12265,7 @@
     "nii": 2.13,
     "retail": 2.1,
     "total": 2.12,
-    "asOf": "2026-12-20 15:03 IST · IPO Ji",
+    "asOf": "2026-12-21 16:23 IST · IPO Ji",
     "day": "Final"
    }
   },
@@ -12326,7 +12326,7 @@
     "nii": 58.7,
     "retail": 70.44,
     "total": 64.57,
-    "asOf": "2026-12-20 15:03 IST · IPO Ji",
+    "asOf": "2026-12-21 16:23 IST · IPO Ji",
     "day": "Final"
    }
   },
@@ -12381,7 +12381,7 @@
     "nii": 2.09,
     "retail": 0.33,
     "total": 1.19,
-    "asOf": "2026-12-20 15:03 IST · IPO Ji",
+    "asOf": "2026-12-21 16:23 IST · IPO Ji",
     "day": "Final"
    }
   },
@@ -12438,7 +12438,7 @@
     "nii": 16.75,
     "retail": 6.3,
     "total": 7.66,
-    "asOf": "2026-12-20 15:03 IST · IPO Ji",
+    "asOf": "2026-12-21 16:23 IST · IPO Ji",
     "day": "Final"
    }
   },
@@ -12475,23 +12475,24 @@
     }
    ],
    "status": "open",
-   "score": 2,
-   "verdict": "wait",
+   "score": 3,
+   "verdict": "listing",
    "reasons": [
-    "Institutions (QIB) bid 10.71x"
+    "Institutions (QIB) bid 12.43x",
+    "Subscribed 8.43x overall"
    ],
    "risks": [
     "Grey market almost flat (3%)",
     "No financials on file: verdict uses grey market and demand only"
    ],
-   "summary": "Mixed signals. Decide on the last day after the institutional (QIB) numbers are in.",
+   "summary": "Good for a listing-day trade; sell on listing rather than holding.",
    "gmpPrev": 24,
    "subs": {
-    "qib": 10.71,
-    "nii": 0.71,
-    "retail": 1.04,
-    "total": 3.73,
-    "asOf": "2026-12-20 15:03 IST · IPO Ji",
+    "qib": 12.43,
+    "nii": 11.82,
+    "retail": 4.69,
+    "total": 8.43,
+    "asOf": "2026-12-21 16:23 IST · IPO Ji",
     "day": "Latest"
    }
   },
@@ -12531,10 +12532,11 @@
     }
    ],
    "status": "open",
-   "score": 3,
+   "score": 4,
    "verdict": "listing",
    "reasons": [
-    "Grey market 56% above issue price"
+    "Grey market 56% above issue price",
+    "Subscribed 15.14x overall"
    ],
    "risks": [
     "No financials on file: verdict uses grey market and demand only"
@@ -12542,11 +12544,11 @@
    "summary": "Good for a listing-day trade; sell on listing rather than holding.",
    "gmpPrev": 250,
    "subs": {
-    "qib": 0.01,
-    "nii": 7.12,
-    "retail": 3.12,
-    "total": 3.09,
-    "asOf": "2026-12-20 15:03 IST · IPO Ji",
+    "qib": 0.23,
+    "nii": 43.36,
+    "retail": 11.57,
+    "total": 15.14,
+    "asOf": "2026-12-21 16:23 IST · IPO Ji",
     "day": "Latest"
    }
   },
@@ -12597,10 +12599,10 @@
    "gmpPrev": 0,
    "subs": {
     "qib": 0,
-    "nii": 0.1,
+    "nii": 0.52,
     "retail": 0,
-    "total": 0.05,
-    "asOf": "2026-12-20 15:03 IST · IPO Ji",
+    "total": 0.24,
+    "asOf": "2026-12-21 16:23 IST · IPO Ji",
     "day": "Latest"
    }
   },
@@ -12637,21 +12639,23 @@
     }
    ],
    "status": "open",
-   "score": 0,
-   "verdict": "avoid",
-   "reasons": [],
+   "score": 1,
+   "verdict": "wait",
+   "reasons": [
+    "Institutions (QIB) bid 2.14x"
+   ],
    "risks": [
     "Grey market almost flat (0%)",
     "No financials on file: verdict uses grey market and demand only"
    ],
-   "summary": "Weak on the checklist. Skip unless you have your own strong view.",
+   "summary": "Mixed signals. Decide on the last day after the institutional (QIB) numbers are in.",
    "gmpPrev": 0,
    "subs": {
-    "qib": 0,
-    "nii": 0.25,
-    "retail": 0.08,
-    "total": 0.09,
-    "asOf": "2026-12-20 15:03 IST · IPO Ji",
+    "qib": 2.14,
+    "nii": 1.52,
+    "retail": 0.34,
+    "total": 1.1,
+    "asOf": "2026-12-21 16:23 IST · IPO Ji",
     "day": "Latest"
    }
   },
@@ -12684,22 +12688,24 @@
     }
    ],
    "status": "open",
-   "score": 2,
-   "verdict": "wait",
+   "score": 6,
+   "verdict": "apply",
    "reasons": [
-    "Grey market 21% above issue price"
+    "Grey market 21% above issue price",
+    "Institutions (QIB) bid 178x",
+    "Oversubscribed 64.6x overall"
    ],
    "risks": [
     "No financials on file: verdict uses grey market and demand only"
    ],
-   "summary": "Mixed signals. Decide on the last day after the institutional (QIB) numbers are in.",
+   "summary": "Strong on the checklist. Worth applying.",
    "gmpPrev": 100,
    "subs": {
-    "qib": 0.28,
-    "nii": 5.45,
-    "retail": 2.16,
-    "total": 2.33,
-    "asOf": "2026-12-20 15:03 IST · IPO Ji",
+    "qib": 178,
+    "nii": 46.51,
+    "retail": 7.55,
+    "total": 64.6,
+    "asOf": "2026-12-21 16:23 IST · IPO Ji",
     "day": "Latest"
    }
   },
@@ -12732,23 +12738,24 @@
     }
    ],
    "status": "open",
-   "score": 1,
-   "verdict": "wait",
+   "score": 3,
+   "verdict": "listing",
    "reasons": [
-    "Institutions (QIB) bid 2.76x"
+    "Institutions (QIB) bid 14.38x",
+    "Subscribed 9.43x overall"
    ],
    "risks": [
     "Grey market almost flat (3%)",
     "No financials on file: verdict uses grey market and demand only"
    ],
-   "summary": "Mixed signals. Decide on the last day after the institutional (QIB) numbers are in.",
+   "summary": "Good for a listing-day trade; sell on listing rather than holding.",
    "gmpPrev": 5,
    "subs": {
-    "qib": 2.76,
-    "nii": 1.86,
-    "retail": 0.46,
-    "total": 1.42,
-    "asOf": "2026-12-20 15:03 IST · IPO Ji",
+    "qib": 14.38,
+    "nii": 16.29,
+    "retail": 3.67,
+    "total": 9.43,
+    "asOf": "2026-12-21 16:23 IST · IPO Ji",
     "day": "Latest"
    }
   },
@@ -12783,7 +12790,7 @@
    "score": 2,
    "verdict": "wait",
    "reasons": [
-    "Institutions (QIB) bid 19x"
+    "Institutions (QIB) bid 61.44x"
    ],
    "risks": [
     "SME issue: small company, big lots, low liquidity",
@@ -12793,11 +12800,11 @@
    "summary": "Mixed signals. Decide on the last day after the institutional (QIB) numbers are in.",
    "gmpPrev": 0,
    "subs": {
-    "qib": 19,
-    "nii": 5.51,
-    "retail": 0.15,
-    "total": 1.68,
-    "asOf": "2026-12-20 15:03 IST · IPO Ji",
+    "qib": 61.44,
+    "nii": 13.27,
+    "retail": 0.7,
+    "total": 4.43,
+    "asOf": "2026-12-21 16:23 IST · IPO Ji",
     "day": "Latest"
    }
   },
@@ -12841,10 +12848,10 @@
    "gmpPrev": 0,
    "subs": {
     "qib": 1.68,
-    "nii": 1.67,
-    "retail": 1.67,
-    "total": 1.67,
-    "asOf": "2026-12-20 15:03 IST · IPO Ji",
+    "nii": 4,
+    "retail": 3.08,
+    "total": 2.88,
+    "asOf": "2026-12-21 16:23 IST · IPO Ji",
     "day": "Latest"
    }
   },
@@ -12871,7 +12878,7 @@
      "v": 0
     }
    ],
-   "status": "upcoming",
+   "status": "open",
    "score": 0,
    "verdict": "avoid",
    "reasons": [],
@@ -12905,7 +12912,7 @@
      "v": 0
     }
    ],
-   "status": "upcoming",
+   "status": "open",
    "score": 0,
    "verdict": "avoid",
    "reasons": [],
@@ -12914,7 +12921,15 @@
     "Grey market almost flat (0%)",
     "No financials on file: verdict uses grey market and demand only"
    ],
-   "summary": "Weak on the checklist. Skip unless you have your own strong view."
+   "summary": "Weak on the checklist. Skip unless you have your own strong view.",
+   "subs": {
+    "qib": 0,
+    "nii": 0.01,
+    "retail": 0.02,
+    "total": 0.02,
+    "asOf": "2026-12-21 16:23 IST · IPO Ji",
+    "day": "Latest"
+   }
   },
   "krishnabuildspace": {
    "id": "krishnabuildspace",
@@ -13024,16 +13039,26 @@
      "v": 0
     }
    ],
-   "status": "upcoming",
-   "score": 0,
-   "verdict": "avoid",
-   "reasons": [],
+   "status": "open",
+   "score": 1,
+   "verdict": "wait",
+   "reasons": [
+    "Institutions (QIB) bid 3.33x"
+   ],
    "risks": [
     "SME issue: small company, big lots, low liquidity",
     "Grey market almost flat (0%)",
     "No financials on file: verdict uses grey market and demand only"
    ],
-   "summary": "Weak on the checklist. Skip unless you have your own strong view."
+   "summary": "Mixed signals. Decide on the last day after the institutional (QIB) numbers are in.",
+   "subs": {
+    "qib": 3.33,
+    "nii": 0.95,
+    "retail": 0.09,
+    "total": 0.42,
+    "asOf": "2026-12-21 16:23 IST · IPO Ji",
+    "day": "Latest"
+   }
   },
   "sobofilmsholdingslt": {
    "id": "sobofilmsholdingslt",
