@@ -1,5 +1,28 @@
 [
  {
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22 15:59 IST",
+  "headline": "Anjali Labtech is today's strongest call",
+  "summary": "9 IPOs open and 0 coming up. Apply: Anjali Labtech. Wait for final-day numbers: Apar Advertisers and Ecofuel Systems. Avoid: NDR InvIT Trust, Transline Technologies, Neptune Holidays, Krishna Buildspace, Sagar Defence Engineering and Supreet Chemicals. Closing today: Anjali Labtech, NDR InvIT Trust and Apar Advertisers. Opening today: Krishna Buildspace, Sagar Defence Engineering and Supreet Chemicals. Your stocks to review: NSDL.",
+  "apply": [
+   "anjalilabtech"
+  ],
+  "listing": [],
+  "wait": [
+   "aparadvertisers",
+   "ecofuelsystems"
+  ],
+  "avoid": [
+   "ndrinvittrust",
+   "translinetechnologies",
+   "neptuneholidays",
+   "krishnabuildspace",
+   "sagardefenceengineering",
+   "supreetchemicals"
+  ],
+  "note": "9 of 10 data sources failed today; the rest were used."
+ },
+ {
   "date": "2026-12-21",
   "generatedAt": "2026-12-21 16:23 IST",
   "headline": "Carlsberg India is today's strongest call",
@@ -1356,26 +1379,6 @@
   "avoid": [
    "jioplatformmainboard",
    "parashealthcare",
-   "core4engineersu",
-   "eaaaalternatives",
-   "sfcenvironmentaltechnologies"
-  ],
-  "note": "7 of 10 data sources failed today; the rest were used."
- },
- {
-  "date": "2026-10-20",
-  "generatedAt": "2026-10-20 14:11 IST",
-  "headline": "Nothing strong on the checklist today",
-  "summary": "3 IPOs open and 4 coming up. Wait for final-day numbers: Jio Platforms, Paras Healthcare and BLS Polymers. Avoid: Jio Platform (U) Mainboard, Core4 Engineers BSE SME U, EAAA India Alternatives and SFC Environmental Technologies. Opening today: Fusion CX, Paras Healthcare and BLS Polymers. Your stocks to review: NSDL.",
-  "apply": [],
-  "listing": [],
-  "wait": [
-   "jioplatforms",
-   "parashealthcare",
-   "blspolymers"
-  ],
-  "avoid": [
-   "jioplatformmainboard",
    "core4engineersu",
    "eaaaalternatives",
    "sfcenvironmentaltechnologies"

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 16:23 IST",
+ "updated": "2026-12-22 15:59 IST",
  "ipos": {
   "greenasiaimpex": {
    "id": "greenasiaimpex",
@@ -12142,7 +12142,7 @@
     "nii": 1.68,
     "retail": 1.13,
     "total": 2.45,
-    "asOf": "2026-12-21 16:23 IST · IPO Ji",
+    "asOf": "2026-12-22 15:59 IST · IPO Ji",
     "day": "Final"
    }
   },
@@ -12438,7 +12438,7 @@
     "nii": 16.75,
     "retail": 6.3,
     "total": 7.66,
-    "asOf": "2026-12-21 16:23 IST · IPO Ji",
+    "asOf": "2026-12-22 15:59 IST · IPO Ji",
     "day": "Final"
    }
   },
@@ -12474,26 +12474,26 @@
      "v": 26
     }
    ],
-   "status": "open",
+   "status": "closed",
    "score": 3,
    "verdict": "listing",
    "reasons": [
     "Institutions (QIB) bid 12.43x",
-    "Subscribed 8.43x overall"
+    "Subscribed 8.55x overall"
    ],
    "risks": [
     "Grey market almost flat (3%)",
     "No financials on file: verdict uses grey market and demand only"
    ],
-   "summary": "Good for a listing-day trade; sell on listing rather than holding.",
+   "summary": "Bidding closed. If you were allotted, a listing gain looks likely.",
    "gmpPrev": 24,
    "subs": {
     "qib": 12.43,
-    "nii": 11.82,
-    "retail": 4.69,
-    "total": 8.43,
-    "asOf": "2026-12-21 16:23 IST · IPO Ji",
-    "day": "Latest"
+    "nii": 11.86,
+    "retail": 4.91,
+    "total": 8.55,
+    "asOf": "2026-12-22 15:59 IST · IPO Ji",
+    "day": "Final"
    }
   },
   "anjalilabtech": {
@@ -12532,23 +12532,24 @@
     }
    ],
    "status": "open",
-   "score": 4,
-   "verdict": "listing",
+   "score": 7,
+   "verdict": "apply",
    "reasons": [
     "Grey market 56% above issue price",
-    "Subscribed 15.14x overall"
+    "Institutions (QIB) bid 238.53x",
+    "Oversubscribed 107.92x overall"
    ],
    "risks": [
     "No financials on file: verdict uses grey market and demand only"
    ],
-   "summary": "Good for a listing-day trade; sell on listing rather than holding.",
+   "summary": "Strong on the checklist. Worth applying.",
    "gmpPrev": 250,
    "subs": {
-    "qib": 0.23,
-    "nii": 43.36,
-    "retail": 11.57,
-    "total": 15.14,
-    "asOf": "2026-12-21 16:23 IST · IPO Ji",
+    "qib": 238.53,
+    "nii": 127.01,
+    "retail": 25.11,
+    "total": 107.92,
+    "asOf": "2026-12-22 15:59 IST · IPO Ji",
     "day": "Latest"
    }
   },
@@ -12598,11 +12599,11 @@
    "summary": "Weak on the checklist. Skip unless you have your own strong view.",
    "gmpPrev": 0,
    "subs": {
-    "qib": 0,
-    "nii": 0.52,
+    "qib": 1.7,
+    "nii": 0.79,
     "retail": 0,
-    "total": 0.24,
-    "asOf": "2026-12-21 16:23 IST · IPO Ji",
+    "total": 1.29,
+    "asOf": "2026-12-22 15:59 IST · IPO Ji",
     "day": "Latest"
    }
   },
@@ -12638,7 +12639,7 @@
      "v": 0
     }
    ],
-   "status": "open",
+   "status": "closed",
    "score": 1,
    "verdict": "wait",
    "reasons": [
@@ -12648,15 +12649,15 @@
     "Grey market almost flat (0%)",
     "No financials on file: verdict uses grey market and demand only"
    ],
-   "summary": "Mixed signals. Decide on the last day after the institutional (QIB) numbers are in.",
+   "summary": "Bidding closed. If you were allotted, don't expect much of a listing gain.",
    "gmpPrev": 0,
    "subs": {
     "qib": 2.14,
-    "nii": 1.52,
-    "retail": 0.34,
-    "total": 1.1,
-    "asOf": "2026-12-21 16:23 IST · IPO Ji",
-    "day": "Latest"
+    "nii": 1.53,
+    "retail": 0.36,
+    "total": 1.12,
+    "asOf": "2026-12-22 15:59 IST · IPO Ji",
+    "day": "Final"
    }
   },
   "carlsberg": {
@@ -12687,26 +12688,26 @@
      "v": 90
     }
    ],
-   "status": "open",
+   "status": "closed",
    "score": 6,
    "verdict": "apply",
    "reasons": [
     "Grey market 21% above issue price",
     "Institutions (QIB) bid 178x",
-    "Oversubscribed 64.6x overall"
+    "Oversubscribed 64.76x overall"
    ],
    "risks": [
     "No financials on file: verdict uses grey market and demand only"
    ],
-   "summary": "Strong on the checklist. Worth applying.",
+   "summary": "Bidding closed. If you were allotted, a listing gain looks likely.",
    "gmpPrev": 100,
    "subs": {
     "qib": 178,
-    "nii": 46.51,
-    "retail": 7.55,
-    "total": 64.6,
-    "asOf": "2026-12-21 16:23 IST · IPO Ji",
-    "day": "Latest"
+    "nii": 46.58,
+    "retail": 7.85,
+    "total": 64.76,
+    "asOf": "2026-12-22 15:59 IST · IPO Ji",
+    "day": "Final"
    }
   },
   "ujinpharma": {
@@ -12737,26 +12738,26 @@
      "v": 5
     }
    ],
-   "status": "open",
+   "status": "closed",
    "score": 3,
    "verdict": "listing",
    "reasons": [
     "Institutions (QIB) bid 14.38x",
-    "Subscribed 9.43x overall"
+    "Subscribed 9.69x overall"
    ],
    "risks": [
     "Grey market almost flat (3%)",
     "No financials on file: verdict uses grey market and demand only"
    ],
-   "summary": "Good for a listing-day trade; sell on listing rather than holding.",
+   "summary": "Bidding closed. If you were allotted, a listing gain looks likely.",
    "gmpPrev": 5,
    "subs": {
     "qib": 14.38,
-    "nii": 16.29,
-    "retail": 3.67,
-    "total": 9.43,
-    "asOf": "2026-12-21 16:23 IST · IPO Ji",
-    "day": "Latest"
+    "nii": 16.35,
+    "retail": 4.15,
+    "total": 9.69,
+    "asOf": "2026-12-22 15:59 IST · IPO Ji",
+    "day": "Final"
    }
   },
   "haritindustries": {
@@ -12786,7 +12787,7 @@
      "v": 0
     }
    ],
-   "status": "open",
+   "status": "closed",
    "score": 2,
    "verdict": "wait",
    "reasons": [
@@ -12797,15 +12798,15 @@
     "Grey market almost flat (0%)",
     "No financials on file: verdict uses grey market and demand only"
    ],
-   "summary": "Mixed signals. Decide on the last day after the institutional (QIB) numbers are in.",
+   "summary": "Bidding closed. If you were allotted, don't expect much of a listing gain.",
    "gmpPrev": 0,
    "subs": {
     "qib": 61.44,
     "nii": 13.27,
     "retail": 0.7,
-    "total": 4.43,
-    "asOf": "2026-12-21 16:23 IST · IPO Ji",
-    "day": "Latest"
+    "total": 4.44,
+    "asOf": "2026-12-22 15:59 IST · IPO Ji",
+    "day": "Final"
    }
   },
   "aparadvertisers": {
@@ -12836,22 +12837,25 @@
     }
    ],
    "status": "open",
-   "score": 0,
-   "verdict": "avoid",
-   "reasons": [],
+   "score": 2,
+   "verdict": "wait",
+   "reasons": [
+    "Institutions (QIB) bid 4.93x",
+    "Subscribed 9.77x overall"
+   ],
    "risks": [
     "SME issue: small company, big lots, low liquidity",
     "Grey market almost flat (0%)",
     "No financials on file: verdict uses grey market and demand only"
    ],
-   "summary": "Weak on the checklist. Skip unless you have your own strong view.",
+   "summary": "Mixed signals. Decide on the last day after the institutional (QIB) numbers are in.",
    "gmpPrev": 0,
    "subs": {
-    "qib": 1.68,
-    "nii": 4,
-    "retail": 3.08,
-    "total": 2.88,
-    "asOf": "2026-12-21 16:23 IST · IPO Ji",
+    "qib": 4.93,
+    "nii": 15.78,
+    "retail": 9.94,
+    "total": 9.77,
+    "asOf": "2026-12-22 15:59 IST · IPO Ji",
     "day": "Latest"
    }
   },
@@ -12924,10 +12928,10 @@
    "summary": "Weak on the checklist. Skip unless you have your own strong view.",
    "subs": {
     "qib": 0,
-    "nii": 0.01,
-    "retail": 0.02,
-    "total": 0.02,
-    "asOf": "2026-12-21 16:23 IST · IPO Ji",
+    "nii": 0.21,
+    "retail": 0.04,
+    "total": 0.08,
+    "asOf": "2026-12-22 15:59 IST · IPO Ji",
     "day": "Latest"
    }
   },
@@ -12954,7 +12958,7 @@
      "v": 0
     }
    ],
-   "status": "upcoming",
+   "status": "open",
    "score": 0,
    "verdict": "avoid",
    "reasons": [],
@@ -12962,7 +12966,15 @@
     "No grey-market quote yet",
     "No financials on file: verdict uses grey market and demand only"
    ],
-   "summary": "Weak on the checklist. Skip unless you have your own strong view."
+   "summary": "Weak on the checklist. Skip unless you have your own strong view.",
+   "subs": {
+    "qib": 0.74,
+    "nii": 0.26,
+    "retail": 0.39,
+    "total": 0.47,
+    "asOf": "2026-12-22 15:59 IST · IPO Ji",
+    "day": "Latest"
+   }
   },
   "sagardefenceengineering": {
    "id": "sagardefenceengineering",
@@ -12973,7 +12985,7 @@
    "open": "2026-12-22",
    "close": "2026-12-24",
    "allot": "2026-12-25",
-   "status": "upcoming",
+   "status": "open",
    "score": 0,
    "verdict": "avoid",
    "reasons": [],
@@ -12981,7 +12993,15 @@
     "No grey-market quote yet",
     "No financials on file: verdict uses grey market and demand only"
    ],
-   "summary": "Weak on the checklist. Skip unless you have your own strong view."
+   "summary": "Weak on the checklist. Skip unless you have your own strong view.",
+   "subs": {
+    "qib": 0,
+    "nii": 0.08,
+    "retail": 0.39,
+    "total": 0.09,
+    "asOf": "2026-12-22 15:59 IST · IPO Ji",
+    "day": "Latest"
+   }
   },
   "supreetchemicals": {
    "id": "supreetchemicals",
@@ -13006,7 +13026,7 @@
      "v": 0
     }
    ],
-   "status": "upcoming",
+   "status": "open",
    "score": 0,
    "verdict": "avoid",
    "reasons": [],
@@ -13014,7 +13034,15 @@
     "No grey-market quote yet",
     "No financials on file: verdict uses grey market and demand only"
    ],
-   "summary": "Weak on the checklist. Skip unless you have your own strong view."
+   "summary": "Weak on the checklist. Skip unless you have your own strong view.",
+   "subs": {
+    "qib": 1.41,
+    "nii": 0.55,
+    "retail": 0.43,
+    "total": 0.74,
+    "asOf": "2026-12-22 15:59 IST · IPO Ji",
+    "day": "Latest"
+   }
   },
   "ecofuelsystems": {
    "id": "ecofuelsystems",
@@ -13043,7 +13071,7 @@
    "score": 1,
    "verdict": "wait",
    "reasons": [
-    "Institutions (QIB) bid 3.33x"
+    "Institutions (QIB) bid 4.35x"
    ],
    "risks": [
     "SME issue: small company, big lots, low liquidity",
@@ -13052,11 +13080,11 @@
    ],
    "summary": "Mixed signals. Decide on the last day after the institutional (QIB) numbers are in.",
    "subs": {
-    "qib": 3.33,
-    "nii": 0.95,
-    "retail": 0.09,
-    "total": 0.42,
-    "asOf": "2026-12-21 16:23 IST · IPO Ji",
+    "qib": 4.35,
+    "nii": 1.39,
+    "retail": 0.7,
+    "total": 0.98,
+    "asOf": "2026-12-22 15:59 IST · IPO Ji",
     "day": "Latest"
    }
   },
