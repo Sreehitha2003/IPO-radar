@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 16:00 IST",
+ "updated": "2026-12-28 17:22 IST",
  "ipos": {
   "greenasiaimpex": {
    "id": "greenasiaimpex",
@@ -12603,7 +12603,7 @@
     "nii": 0.81,
     "retail": 0,
     "total": 1.3,
-    "asOf": "2026-12-27 16:00 IST · IPO Ji",
+    "asOf": "2026-12-28 17:22 IST · IPO Ji",
     "day": "Final"
    }
   },
@@ -12888,10 +12888,19 @@
    "reasons": [],
    "risks": [
     "Grey market almost flat (0%)",
+    "Institutions only 0.66x on the final day",
     "No financials on file: verdict uses grey market and demand only"
    ],
    "summary": "Bidding closed. If you were allotted, don't expect much of a listing gain.",
-   "gmpPrev": 0
+   "gmpPrev": 0,
+   "subs": {
+    "qib": 0.66,
+    "nii": 4.99,
+    "retail": 0.59,
+    "total": 1.55,
+    "asOf": "2026-12-28 17:22 IST · IPO Ji",
+    "day": "Final"
+   }
   },
   "neptuneholidays": {
    "id": "neptuneholidays",
@@ -12933,7 +12942,7 @@
     "nii": 3.66,
     "retail": 0.24,
     "total": 1.12,
-    "asOf": "2026-12-27 16:00 IST · IPO Ji",
+    "asOf": "2026-12-28 17:22 IST · IPO Ji",
     "day": "Final"
    }
   },
@@ -12976,7 +12985,7 @@
     "nii": 10.03,
     "retail": 7.65,
     "total": 6.52,
-    "asOf": "2026-12-27 16:00 IST · IPO Ji",
+    "asOf": "2026-12-28 17:22 IST · IPO Ji",
     "day": "Final"
    }
   },
@@ -13003,7 +13012,7 @@
     "nii": 1.82,
     "retail": 2.97,
     "total": 1.84,
-    "asOf": "2026-12-27 16:00 IST · IPO Ji",
+    "asOf": "2026-12-28 17:22 IST · IPO Ji",
     "day": "Final"
    }
   },
@@ -13047,7 +13056,7 @@
     "nii": 125.59,
     "retail": 20.07,
     "total": 45.24,
-    "asOf": "2026-12-27 16:00 IST · IPO Ji",
+    "asOf": "2026-12-28 17:22 IST · IPO Ji",
     "day": "Final"
    }
   },
@@ -13091,7 +13100,7 @@
     "nii": 2.99,
     "retail": 4.46,
     "total": 3.95,
-    "asOf": "2026-12-27 16:00 IST · IPO Ji",
+    "asOf": "2026-12-28 17:22 IST · IPO Ji",
     "day": "Final"
    }
   },
