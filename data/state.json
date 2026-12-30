@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 16:49 IST",
+ "updated": "2026-12-30 16:26 IST",
  "ipos": {
   "greenasiaimpex": {
    "id": "greenasiaimpex",
@@ -12883,22 +12883,23 @@
     }
    ],
    "status": "closed",
-   "score": 0,
-   "verdict": "avoid",
-   "reasons": [],
+   "score": 1,
+   "verdict": "wait",
+   "reasons": [
+    "Subscribed 11.93x overall"
+   ],
    "risks": [
     "Grey market almost flat (0%)",
-    "Institutions only 0.79x on the final day",
     "No financials on file: verdict uses grey market and demand only"
    ],
    "summary": "Bidding closed. If you were allotted, don't expect much of a listing gain.",
    "gmpPrev": 0,
    "subs": {
-    "qib": 0.79,
-    "nii": 9.02,
-    "retail": 2.21,
-    "total": 3.26,
-    "asOf": "2026-12-29 16:49 IST · IPO Ji",
+    "qib": 1.64,
+    "nii": 36.31,
+    "retail": 7.36,
+    "total": 11.93,
+    "asOf": "2026-12-30 16:26 IST · IPO Ji",
     "day": "Final"
    }
   },
