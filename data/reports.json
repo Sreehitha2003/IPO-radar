@@ -1,5 +1,16 @@
 [
  {
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02 16:06 IST",
+  "headline": "No IPOs open or coming up",
+  "summary": "0 IPOs open and 0 coming up. Your stocks to review: NSDL.",
+  "apply": [],
+  "listing": [],
+  "wait": [],
+  "avoid": [],
+  "note": "9 of 10 data sources failed today; the rest were used."
+ },
+ {
   "date": "2027-01-01",
   "generatedAt": "2027-01-01 16:56 IST",
   "headline": "No IPOs open or coming up",
@@ -1260,24 +1271,6 @@
   ],
   "avoid": [
    "vectrasenprocon"
-  ],
-  "note": "6 of 10 data sources failed today; the rest were used."
- },
- {
-  "date": "2026-10-31",
-  "generatedAt": "2026-10-31 15:17 IST",
-  "headline": "Nothing strong on the checklist today",
-  "summary": "4 IPOs open and 1 coming up. Wait for final-day numbers: Maxwell Engineering Solutions, Bombay Coated Special Steels and HGS (India). Avoid: Vectras Enprocon and Vedant Poly Fabs Upcoming. Your stocks to review: NSDL.",
-  "apply": [],
-  "listing": [],
-  "wait": [
-   "maxwellengineeringsolutions",
-   "bombaycoatedspecialsteels",
-   "hgs"
-  ],
-  "avoid": [
-   "vectrasenprocon",
-   "vedantpolyfabs"
   ],
   "note": "6 of 10 data sources failed today; the rest were used."
  }
